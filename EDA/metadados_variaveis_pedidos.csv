@@ -1,0 +1,6 @@
+﻿Variável,Descrição,Tipo lógico,Unidade/Domínio,Tipo (pandas),Nulos (n),Nulos (%),Valores únicos,Exemplos,Hipótese esperada,Papel no modelo,Tratamento no EDA
+id_pedido,Identificador único do pedido,Identificador,Inteiro,int64,0,0.0,1977,1001467582914 | 1002041733861 | 1007388416391,Nenhuma (chave),Chave — não usar como feature,Usado para checar unicidade
+id_cliente,Identificador único do cliente (chave para join com a tabela de clientes),Identificador,Inteiro,int64,0,0.0,664,1377618222119 | 7615097701411 | 3203166621981,Nenhuma (chave),Chave — não usar como feature,Usado para checar unicidade
+valor,Valor do pedido,Numérica (faixa),"R$ - intervalo (a,b]",object,1,0.05,4,"(0, 500] | (500, 1000] | (1000, 2000]","Maior valor, maior risco",Feature,Ponto médio do intervalo
+atraso,Atraso no pagamento do pedido,Numérica (faixa),"Dias - intervalo (a,b])",object,1,0.05,9,"(0, 2] | (-100, 0] | (2, 4]","Quanto maior o atraso, maior o risco",Feature,"Ponto médio do intervalo, zerar quando o valor for < 0"
+data_entrega,Data em que o pedido foi entregue ao cliente,Data,A/M/D,object,0,0.0,539,2023-07-29 | 2023-08-08 | 2023-11-28,—,Feature,Transformar em datetime e separar as últimas compras de cada cliente
