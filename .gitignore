@@ -1,0 +1,7 @@
+/.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+*.csv
+*.parquet
+/Pre-processamento/saida_preprocessamento/
