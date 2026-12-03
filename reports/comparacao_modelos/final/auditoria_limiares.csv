@@ -1,0 +1,37 @@
+modelo,criterio,status,fonte,prova
+A_CB01_baseline_native,F1 máximo,disponível,reports/experiments/catboost/thresholds/A/A_CB01_baseline_native/run_001/thresholds.json,registro local anterior ao congelamento
+A_CB01_baseline_native,F2 máximo,disponível,reports/experiments/catboost/thresholds/A/A_CB01_baseline_native/run_001/thresholds.json,registro local anterior ao congelamento
+A_CB01_baseline_native,Recall mínimo 70%,disponível,reports/experiments/catboost/thresholds/A/A_CB01_baseline_native/run_001/thresholds.json,registro local anterior ao congelamento
+A_CB01_baseline_native,Recall mínimo 80%,disponível,reports/experiments/catboost/thresholds/A/A_CB01_baseline_native/run_001/thresholds.json,registro local anterior ao congelamento
+A_CB01_baseline_native,Precisão mínima 50%,disponível,reports/experiments/catboost/thresholds/A/A_CB01_baseline_native/run_001/thresholds.json,registro local anterior ao congelamento
+A_CB01_baseline_native,Precisão mínima 60%,disponível,reports/experiments/catboost/thresholds/A/A_CB01_baseline_native/run_001/thresholds.json,registro local anterior ao congelamento
+C_LR13_tuned,F1 máximo,disponível,reports/experiments/logistic_regression/thresholds/C/run_002/limiares_validacao.json,registro local anterior ao congelamento
+C_LR13_tuned,F2 máximo,disponível,reports/experiments/logistic_regression/thresholds/C/run_002/limiares_validacao.json,registro local anterior ao congelamento
+C_LR13_tuned,Recall mínimo 80%,disponível,reports/experiments/logistic_regression/thresholds/C/run_002/limiares_validacao.json,registro local anterior ao congelamento
+A_RF20_tuning_03,F1 máximo,disponível,reports/candidatos_random_forest_provisorios.csv,registro local anterior ao congelamento
+C_RF20_tuning_19,F1 máximo,disponível,reports/candidatos_random_forest_provisorios.csv,registro local anterior ao congelamento
+C_LR13_tuned,Precisão mínima 60%,disponível,reports/comparacao_modelos/final/manifesto_congelado.json,manifesto congelado
+A_LR12_woe,F1 máximo,não encontrado antes do teste,,
+A_LR12_woe,F2 máximo,não encontrado antes do teste,,
+A_LR12_woe,Recall mínimo 70%,não encontrado antes do teste,,
+A_LR12_woe,Recall mínimo 80%,não encontrado antes do teste,,
+A_LR12_woe,Precisão mínima 50%,não encontrado antes do teste,,
+A_LR12_woe,Precisão mínima 60%,não encontrado antes do teste,,
+A_RF20_tuning_03,F2 máximo,não encontrado antes do teste,,
+A_RF20_tuning_03,Recall mínimo 70%,não encontrado antes do teste,,
+A_RF20_tuning_03,Recall mínimo 80%,não encontrado antes do teste,,
+A_RF20_tuning_03,Precisão mínima 50%,não encontrado antes do teste,,
+A_RF20_tuning_03,Precisão mínima 60%,não encontrado antes do teste,,
+C_LR13_tuned,Recall mínimo 70%,não encontrado antes do teste,,
+C_LR13_tuned,Precisão mínima 50%,não encontrado antes do teste,,
+C_CB03_rare_10,F1 máximo,não encontrado antes do teste,,
+C_CB03_rare_10,F2 máximo,não encontrado antes do teste,,
+C_CB03_rare_10,Recall mínimo 70%,não encontrado antes do teste,,
+C_CB03_rare_10,Recall mínimo 80%,não encontrado antes do teste,,
+C_CB03_rare_10,Precisão mínima 50%,não encontrado antes do teste,,
+C_CB03_rare_10,Precisão mínima 60%,não encontrado antes do teste,,
+C_RF20_tuning_19,F2 máximo,não encontrado antes do teste,,
+C_RF20_tuning_19,Recall mínimo 70%,não encontrado antes do teste,,
+C_RF20_tuning_19,Recall mínimo 80%,não encontrado antes do teste,,
+C_RF20_tuning_19,Precisão mínima 50%,não encontrado antes do teste,,
+C_RF20_tuning_19,Precisão mínima 60%,não encontrado antes do teste,,

@@ -1,0 +1,7 @@
+cenario,algoritmo,baseline,baseline_cv_roc_auc,baseline_validacao_roc_auc,candidato,candidato_cv_roc_auc,candidato_cv_desvio,candidato_validacao_roc_auc,mudanca_principal
+A,Regressão logística,A_LR01_baseline,0.7390690023551636,0.7739792053983336,A_LR12_woe,0.7519584464952269,0.0146709218235568,0.7794188528540935,WoE supervisionado por fold
+A,CatBoost,A_CB01_baseline_native,0.770259427622212,0.7681264201611238,A_CB01_baseline_native,0.770259427622212,0.0260451655202352,0.7681264201611238,Baseline nativo mantido
+A,Random Forest,A_RF01_baseline,0.7334625233916642,0.7169202873602791,A_RF20_tuning_03,0.7541970461480189,0.0274053460301566,0.7454726984782758,Busca aleatória conjunta
+C,Regressão logística,C_LR01_baseline,0.6868812288938309,0.7506976744186046,C_LR13_tuned,0.7532802075611562,0.0616194493482882,0.8372093023255814,"Busca aleatória L2, pesos e frequência"
+C,CatBoost,C_CB01_baseline_native,0.7180380528786755,0.8218604651162791,C_CB03_rare_10,0.7263960958734865,0.0487757286903927,0.8176744186046512,Agrupamento de categorias raras (mínimo 10)
+C,Random Forest,C_RF01_baseline,0.7044642121736265,0.7774418604651162,C_RF20_tuning_19,0.7392739477802488,0.0537378154758729,0.8097674418604651,Busca aleatória conjunta

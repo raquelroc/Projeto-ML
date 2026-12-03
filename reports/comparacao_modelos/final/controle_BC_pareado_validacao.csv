@@ -1,0 +1,4 @@
+algoritmo,modelo_B,modelo_C,delta_C_menos_B,ic95_inferior,ic95_superior,n,positivos,particao
+LogisticRegression,B_LR01_baseline,C_LR01_baseline,0.14139534883720917,0.010697674418604693,0.2641860465116279,111,25,validação desenvolvimento
+CatBoostClassifier,B_CB01_baseline_native,C_CB01_baseline_native,0.19069767441860463,0.05115116279069774,0.3274883720930232,111,25,validação desenvolvimento
+RandomForestClassifier,B_RF01_baseline,C_RF01_baseline,0.2534883720930231,0.09139534883720923,0.4069825581395349,111,25,validação desenvolvimento

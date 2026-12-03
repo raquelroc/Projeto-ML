@@ -1,0 +1,7 @@
+cenario,modelo,faixa,n,inadimplentes,nao_inadimplentes,taxa_observada
+A,A_CB01_baseline_native,Faixa 1: fluxo padrão,212,27,185,0.12735849056603774
+A,A_CB01_baseline_native,Faixa 2: revisão,133,45,88,0.3383458646616541
+A,A_CB01_baseline_native,Faixa 3: revisão prioritária,105,69,36,0.6571428571428571
+C,C_LR13_tuned,Faixa 1: fluxo padrão,59,2,57,0.03389830508474576
+C,C_LR13_tuned,Faixa 2: revisão,43,16,27,0.37209302325581395
+C,C_LR13_tuned,Faixa 3: revisão prioritária,9,7,2,0.7777777777777778

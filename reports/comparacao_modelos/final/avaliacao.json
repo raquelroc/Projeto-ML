@@ -1,0 +1,11 @@
+{
+  "status": "avaliado",
+  "criado_utc": "2026-12-02T21:06:36.161074+00:00",
+  "manifesto_sha256": "ca13ffc0dffca795f297916285f1c8fcf6ed7ab1b3f1b49686fbf6a1dc9e5537",
+  "n_modelos": 8,
+  "recomendacoes_congeladas": {
+    "A": "A_CB01_baseline_native",
+    "C": "C_LR13_tuned"
+  },
+  "limites": "Resultados de teste não alteram a seleção. C retrospectivo; sem validade temporal demonstrada."
+}

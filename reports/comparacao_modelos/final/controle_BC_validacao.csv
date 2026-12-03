@@ -1,0 +1,7 @@
+algoritmo,cenario,modelo,n,roc_auc,average_precision
+LogisticRegression,B,B_LR01_baseline,111,0.6093023255813954,0.31719772828932136
+LogisticRegression,C,C_LR01_baseline,111,0.7506976744186046,0.45798771373074243
+CatBoostClassifier,B,B_CB01_baseline_native,111,0.6311627906976744,0.33213927556881273
+CatBoostClassifier,C,C_CB01_baseline_native,111,0.8218604651162791,0.5681491112441157
+RandomForestClassifier,B,B_RF01_baseline,111,0.5239534883720931,0.24750356191151704
+RandomForestClassifier,C,C_RF01_baseline,111,0.7774418604651162,0.5594972201400064

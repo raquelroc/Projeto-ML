@@ -1,0 +1,129 @@
+{
+  "versao": 1,
+  "criado_utc": "2026-12-02T21:06:08.194849+00:00",
+  "status": "congelado_antes_teste",
+  "criterio_selecao": "Maior ROC-AUC CV por família e cenário; para proposta de cada cenário, maior ROC-AUC CV entre os três. Referências históricas e ablação são apenas comparações de sensibilidade. Sem reescolha pelo teste.",
+  "candidatos": [
+    {
+      "cenario": "A",
+      "algoritmo": "Regressão logística",
+      "modelo": "A_LR12_woe",
+      "papel": "maior ROC-AUC média nos cinco folds",
+      "caminho_modelo": "models/logistic_regression/application/A_LR12_woe/run_001/pipeline.joblib",
+      "sha256_modelo": "0b3b00487649dd312db03cdf72a81826a195a884ecffe7165477dfeeed3ee66f",
+      "sha256_metricas_validacao": "74b28c5ae1e3560429bc2c4cbda40fb330fa742e827f3282a39c85e1a03da475",
+      "cv_roc_auc": 0.7519584464952269,
+      "cv_desvio": 0.0146709218235568,
+      "validacao_roc_auc": 0.7794188528540935
+    },
+    {
+      "cenario": "A",
+      "algoritmo": "CatBoost",
+      "modelo": "A_CB01_baseline_native",
+      "papel": "maior ROC-AUC média nos cinco folds",
+      "caminho_modelo": "models/catboost/application/A_CB01_baseline_native/run_001/pipeline.joblib",
+      "sha256_modelo": "5525badb4bbeaf14c362f94eb560efbd4dc3a4a6b83481771303c9a1a539ad5c",
+      "sha256_metricas_validacao": "9d5866e67078c0cdf50ecec765bf757315378600342f84530a78321840ddd136",
+      "cv_roc_auc": 0.770259427622212,
+      "cv_desvio": 0.0260451655202352,
+      "validacao_roc_auc": 0.7681264201611238
+    },
+    {
+      "cenario": "A",
+      "algoritmo": "Random Forest",
+      "modelo": "A_RF20_tuning_03",
+      "papel": "maior ROC-AUC média nos cinco folds",
+      "caminho_modelo": "models/random_forest/application/A_RF20_tuning_03/run_001/pipeline.joblib",
+      "sha256_modelo": "6dab6a9436205597f158ceea8fb7958c161d934687c538c84d38245edade5cfa",
+      "sha256_metricas_validacao": "3a6189dec72e676a66ee93d659b2fc074b1b14ad48ba91d82c7140d610602f5f",
+      "cv_roc_auc": 0.7541970461480189,
+      "cv_desvio": 0.0274053460301566,
+      "validacao_roc_auc": 0.7454726984782758
+    },
+    {
+      "cenario": "C",
+      "algoritmo": "Regressão logística",
+      "modelo": "C_LR13_tuned",
+      "papel": "maior ROC-AUC média nos cinco folds",
+      "caminho_modelo": "models/logistic_regression/behavioral/C_LR13_tuned/run_001/pipeline.joblib",
+      "sha256_modelo": "d8c03ba0bd711d83f5e38593811d2e5a107343429ed4e73cdd9a21373b261762",
+      "sha256_metricas_validacao": "94bdbb19a6af20dd6cae4473d23b8e0e71f6572bd5ea40cc5804f6943348cc5c",
+      "cv_roc_auc": 0.7532802075611562,
+      "cv_desvio": 0.0616194493482882,
+      "validacao_roc_auc": 0.8372093023255814
+    },
+    {
+      "cenario": "C",
+      "algoritmo": "CatBoost",
+      "modelo": "C_CB03_rare_10",
+      "papel": "maior ROC-AUC média nos cinco folds",
+      "caminho_modelo": "models/catboost/behavioral/C_CB03_rare_10/run_001/pipeline.joblib",
+      "sha256_modelo": "507c87e9a3c710b4ad5b0e21d0721109728b744593a34cac0c8f12e0af22dd9e",
+      "sha256_metricas_validacao": "bfad822d42107c088826784f1ed0fc0ee215b05e0ceb7687db22efc70f4836fc",
+      "cv_roc_auc": 0.7263960958734865,
+      "cv_desvio": 0.0487757286903927,
+      "validacao_roc_auc": 0.8176744186046512
+    },
+    {
+      "cenario": "C",
+      "algoritmo": "Random Forest",
+      "modelo": "C_RF20_tuning_19",
+      "papel": "maior ROC-AUC média nos cinco folds",
+      "caminho_modelo": "models/random_forest/behavioral/C_RF20_tuning_19/run_001/pipeline.joblib",
+      "sha256_modelo": "dfb7ef0ad433a2b29e7f419228f13e4678fe602ef5bde30bd848733b31f23795",
+      "sha256_metricas_validacao": "c4cdc651960de4753f2dbaad0591c61273b9d705dd9e206c85a2d627e193fec1",
+      "cv_roc_auc": 0.7392739477802488,
+      "cv_desvio": 0.0537378154758729,
+      "validacao_roc_auc": 0.8097674418604651
+    },
+    {
+      "cenario": "A",
+      "algoritmo": "Regressão logística",
+      "modelo": "A_LR07_rare_20",
+      "papel": "referência histórica selecionada com validação",
+      "caminho_modelo": "models/logistic_regression/application/A_LR07_rare_20/run_001/pipeline.joblib",
+      "sha256_modelo": "03374418c3b8ff261917908d90855bf5b09acc0c6a1d098b72ca8ed10ab87b27",
+      "sha256_metricas_validacao": "c92da322d78db3643f1abb647e778da9a165174433c1350f63d9a1858ab9d4a5",
+      "cv_roc_auc": 0.7447163004203396,
+      "cv_desvio": 0.0261052670042823,
+      "validacao_roc_auc": 0.7818288232458859
+    },
+    {
+      "cenario": "C",
+      "algoritmo": "CatBoost",
+      "modelo": "C_CB15_sem_atraso",
+      "papel": "sensibilidade: C sem atributos de atraso",
+      "caminho_modelo": "models/catboost/behavioral/C_CB15_sem_atraso/run_001/pipeline.joblib",
+      "sha256_modelo": "f391e323d9d8e5db5b05fd8f449cd1e0b9680bd3b28fe8ddba262cabd624efe2",
+      "sha256_metricas_validacao": "481f2353982ebb0f5bdb6ba27b5ca6aba5c94eb0bc7139a80b9b24612d8bf07d",
+      "cv_roc_auc": 0.6363190840952144,
+      "cv_desvio": 0.0547739062042365,
+      "validacao_roc_auc": 0.7162790697674419
+    }
+  ],
+  "politica": {
+    "A": {
+      "modelo": "A_CB01_baseline_native",
+      "limiar_inferior": 0.23,
+      "limiar_superior": 0.45
+    },
+    "C": {
+      "modelo": "C_LR13_tuned",
+      "limiar_inferior": 0.45,
+      "limiar_superior": 0.66
+    }
+  },
+  "hashes_dados": {
+    "manifest_sha256": "b85b292ac2e14020f7a6ebdca97e4da5a4dfa94a692255e54c74b786653ffe42",
+    "clientes_sha256": "252423906c7ef1f8b5de13ed9677f176fd28b190a4382988f99397d722709587",
+    "pedidos_sha256": "123ef09483dbbcdecdbe64618df5839151917627f6e9e7ad11df6d6399bd623a",
+    "pipeline_sha256": "c785943c8065a064d5138b9a3d598eaf61e40e760a08bc04d937a08c6590456e"
+  },
+  "hashes_folds": {
+    "A": "98e6ee926134637013b1c466c04d5dcd9e889450694c9b830893ec64cc33cb92",
+    "C": "4455193740821c190a59a2148d464bd10757d2cad2982f59a3b8559875392b44"
+  },
+  "python": "3.13.6",
+  "sklearn": "1.8.0",
+  "observacoes": "Teste é avaliação final deste congelamento; cenário C retrospectivo e limites experimentais não constituem política aprovada."
+}
